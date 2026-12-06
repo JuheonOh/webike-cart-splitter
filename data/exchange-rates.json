@@ -1,10 +1,10 @@
 {
   "source": "customs.go.kr via kbexpress.kr",
   "sourceUrl": "https://www.kbexpress.kr/customs-exchange-rate.html",
-  "period": "2026-11-29 ~ 2026-12-05",
-  "updatedAt": "2026-11-29T17:19:11+09:00",
+  "period": "2026-12-06 ~ 2026-12-12",
+  "updatedAt": "2026-12-06T17:33:03+09:00",
   "rates": {
-    "USD": 1342.82,
-    "JPY": 8.4409
+    "USD": 1329.32,
+    "JPY": 8.2917
   }
 }
